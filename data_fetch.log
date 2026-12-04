@@ -7514,3 +7514,8 @@
 2026-12-03 01:54:59,991 - INFO - [NIFTY50] yfinance fetched 1875 rows
 2026-12-03 01:55:00,569 - INFO - [NIFTY50] Inserted 1875 candles
 2026-12-03 01:55:02,579 - INFO - Cycle complete. README updated.
+2026-12-04 04:03:40,233 - INFO - Starting fetch cycle
+2026-12-04 04:03:41,179 - INFO - [NIFTY50] ETF volume merged from NIFTYBEES.NS
+2026-12-04 04:03:41,181 - INFO - [NIFTY50] yfinance fetched 1519 rows
+2026-12-04 04:03:41,831 - INFO - [NIFTY50] Inserted 1519 candles
+2026-12-04 04:03:43,840 - INFO - Cycle complete. README updated.
